@@ -1,11 +1,12 @@
 document.getElementById("registerForm").addEventListener("submit", async (e) => {
   e.preventDefault();
 
+  // IDs tavam sem "reg-" entao nao encontravam nada
   const data = {
-    username: document.getElementById("username").value,
-    email: document.getElementById("email").value,
-    password: document.getElementById("password").value,
-    confirm: document.getElementById("confirm").value
+    username: document.getElementById("reg-username").value,
+    email: document.getElementById("reg-email").value,
+    password: document.getElementById("reg-password").value,
+    confirm: document.getElementById("reg-confirm").value
   };
 
   console.log("Enviando dados:", data);

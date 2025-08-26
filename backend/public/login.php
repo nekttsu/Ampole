@@ -1,5 +1,7 @@
 <?php
-require_once '/var/www/config/db.php';
+## tava dando erro em todas ent mudei pra isso VV
+require_once __DIR__ . '/../config/db.php';
+
 
 header("Content-Type: application/json; charset=UTF-8");
 
@@ -17,8 +19,8 @@ $response = ["success" => false, "message" => ""];
 
 $data = json_decode(file_get_contents("php://input"), true);
 
-var_dump($data);
-exit;
+## var_dump($data);
+## exit;
 
 if ($_SERVER['REQUEST_METHOD'] === "POST") {
     $username = trim($data['username'] ?? "");
